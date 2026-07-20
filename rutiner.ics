@@ -1,0 +1,114 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Rutinekalender//DA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Rutiner
+X-WR-TIMEZONE:Europe/Copenhagen
+BEGIN:VEVENT
+UID:viskestykker-karklude@rutinekalender
+DTSTART;VALUE=DATE:20260721
+DTEND;VALUE=DATE:20260722
+RRULE:FREQ=DAILY;INTERVAL=3
+SUMMARY:Skift viskestykker og karklude
+DESCRIPTION:Smid de brugte til vask og læg rene frem.
+END:VEVENT
+BEGIN:VEVENT
+UID:haandklaeder@rutinekalender
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260727
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Vask håndklæder
+END:VEVENT
+BEGIN:VEVENT
+UID:sengetoej@rutinekalender
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+RRULE:FREQ=WEEKLY;INTERVAL=2;BYDAY=SA
+SUMMARY:Skift sengetøj
+END:VEVENT
+BEGIN:VEVENT
+UID:opvaskemaskine@rutinekalender
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+RRULE:FREQ=MONTHLY
+SUMMARY:Opvaskemaskine: salt, afspænding og rens filter
+DESCRIPTION:Fyld salt og afspændingsmiddel op. Tag filteret ud og skyl det under hanen.
+END:VEVENT
+BEGIN:VEVENT
+UID:vaskemaskine@rutinekalender
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+RRULE:FREQ=MONTHLY
+SUMMARY:Vaskemaskine: servicevask
+DESCRIPTION:Kør en tom vask på 90 grader. Tør gummilisten af og rens sæbeskuffen.
+END:VEVENT
+BEGIN:VEVENT
+UID:kaffemaskine@rutinekalender
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+RRULE:FREQ=MONTHLY
+SUMMARY:Afkalk kaffemaskine
+DESCRIPTION:Kør afkalkningsprogram eller citronsyreopløsning igennem. Vandet i København er hårdt, så månedligt er passende.
+END:VEVENT
+BEGIN:VEVENT
+UID:afloeb@rutinekalender
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+RRULE:FREQ=MONTHLY
+SUMMARY:Rens afløb (bad og køkken)
+DESCRIPTION:Fjern hår fra risten i badet og hæld kogende vand eller afløbsrens i.
+END:VEVENT
+BEGIN:VEVENT
+UID:hovedrent-zone@rutinekalender
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+RRULE:FREQ=MONTHLY
+SUMMARY:Hovedrengøring: ét rum (rotér)
+DESCRIPTION:Vælg ét rum og gør det grundigt: paneler, dørkarme, bag møbler, lampeskærme. Rotér mellem rummene måned for måned.
+END:VEVENT
+BEGIN:VEVENT
+UID:emhaette@rutinekalender
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+RRULE:FREQ=MONTHLY;INTERVAL=2
+SUMMARY:Rens emhættefilter
+DESCRIPTION:Læg fedtfilteret i blød i varmt vand med opvaskemiddel eller kør det i opvaskemaskinen.
+END:VEVENT
+BEGIN:VEVENT
+UID:koeleskab@rutinekalender
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+RRULE:FREQ=MONTHLY;INTERVAL=3
+SUMMARY:Rengør køleskab
+DESCRIPTION:Tøm hylderne, tør af indvendigt og smid gamle varer ud. Tjek datoer.
+END:VEVENT
+BEGIN:VEVENT
+UID:madras@rutinekalender
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+RRULE:FREQ=MONTHLY;INTERVAL=3
+SUMMARY:Vend og støvsug madras
+END:VEVENT
+BEGIN:VEVENT
+UID:vinduer@rutinekalender
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+RRULE:FREQ=MONTHLY;INTERVAL=3
+SUMMARY:Puds vinduer
+END:VEVENT
+BEGIN:VEVENT
+UID:roegalarm@rutinekalender
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+RRULE:FREQ=MONTHLY;INTERVAL=6
+SUMMARY:Test røgalarm (skift evt. batteri)
+END:VEVENT
+BEGIN:VEVENT
+UID:dyner-puder@rutinekalender
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+RRULE:FREQ=MONTHLY;INTERVAL=6
+SUMMARY:Vask dyner og puder
+DESCRIPTION:Tjek vaskeanvisningen. De fleste kan vaskes ved 60 grader og tørres med tørrebolde.
+END:VEVENT
+END:VCALENDAR
