@@ -4,11 +4,28 @@ PRODID:-//Rutinekalender//DA
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Rutiner
 X-WR-TIMEZONE:Europe/Copenhagen
+BEGIN:VTIMEZONE
+TZID:Europe/Copenhagen
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:viskestykker-karklude@rutinekalender
 DTSTART;VALUE=DATE:20260721
 DTEND;VALUE=DATE:20260722
-RRULE:FREQ=DAILY;INTERVAL=3
+RRULE:FREQ=WEEKLY;INTERVAL=2
 SUMMARY:Skift viskestykker og karklude
 DESCRIPTION:Smid de brugte til vask og læg rene frem.
 END:VEVENT
@@ -31,7 +48,7 @@ UID:opvaskemaskine@rutinekalender
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 RRULE:FREQ=MONTHLY
-SUMMARY:Opvaskemaskine: salt, afspænding og rens filter
+SUMMARY:Opvaskemaskine: salt\, afspænding og rens filter
 DESCRIPTION:Fyld salt og afspændingsmiddel op. Tag filteret ud og skyl det under hanen.
 END:VEVENT
 BEGIN:VEVENT
@@ -48,7 +65,7 @@ DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 RRULE:FREQ=MONTHLY
 SUMMARY:Afkalk kaffemaskine
-DESCRIPTION:Kør afkalkningsprogram eller citronsyreopløsning igennem. Vandet i København er hårdt, så månedligt er passende.
+DESCRIPTION:Kør afkalkningsprogram eller citronsyreopløsning igennem.
 END:VEVENT
 BEGIN:VEVENT
 UID:afloeb@rutinekalender
@@ -59,12 +76,28 @@ SUMMARY:Rens afløb (bad og køkken)
 DESCRIPTION:Fjern hår fra risten i badet og hæld kogende vand eller afløbsrens i.
 END:VEVENT
 BEGIN:VEVENT
-UID:hovedrent-zone@rutinekalender
-DTSTART;VALUE=DATE:20260830
-DTEND;VALUE=DATE:20260831
-RRULE:FREQ=MONTHLY
-SUMMARY:Hovedrengøring: ét rum (rotér)
-DESCRIPTION:Vælg ét rum og gør det grundigt: paneler, dørkarme, bag møbler, lampeskærme. Rotér mellem rummene måned for måned.
+UID:hovedrent-vaerelse@rutinekalender
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+RRULE:FREQ=MONTHLY;INTERVAL=3
+SUMMARY:Hovedrengøring: værelse
+DESCRIPTION:Paneler\, dørkarme\, bag møbler\, lampeskærme\, støv i hjørner.
+END:VEVENT
+BEGIN:VEVENT
+UID:hovedrent-badevaerelse@rutinekalender
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+RRULE:FREQ=MONTHLY;INTERVAL=3
+SUMMARY:Hovedrengøring: badeværelse
+DESCRIPTION:Fuger\, afkalkning af fliser og armaturer\, bag toilettet\, udluftningsventil.
+END:VEVENT
+BEGIN:VEVENT
+UID:hovedrent-koekken@rutinekalender
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+RRULE:FREQ=MONTHLY;INTERVAL=3
+SUMMARY:Hovedrengøring: køkken
+DESCRIPTION:Skabslåger\, oven på skabe\, bag komfur og køleskab\, krydderihylde.
 END:VEVENT
 BEGIN:VEVENT
 UID:emhaette@rutinekalender
@@ -80,7 +113,7 @@ DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 RRULE:FREQ=MONTHLY;INTERVAL=3
 SUMMARY:Rengør køleskab
-DESCRIPTION:Tøm hylderne, tør af indvendigt og smid gamle varer ud. Tjek datoer.
+DESCRIPTION:Tøm hylderne\, tør af indvendigt og smid gamle varer ud. Tjek datoer.
 END:VEVENT
 BEGIN:VEVENT
 UID:madras@rutinekalender
@@ -97,18 +130,66 @@ RRULE:FREQ=MONTHLY;INTERVAL=3
 SUMMARY:Puds vinduer
 END:VEVENT
 BEGIN:VEVENT
-UID:roegalarm@rutinekalender
-DTSTART;VALUE=DATE:20261003
-DTEND;VALUE=DATE:20261004
-RRULE:FREQ=MONTHLY;INTERVAL=6
-SUMMARY:Test røgalarm (skift evt. batteri)
-END:VEVENT
-BEGIN:VEVENT
 UID:dyner-puder@rutinekalender
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 RRULE:FREQ=MONTHLY;INTERVAL=6
 SUMMARY:Vask dyner og puder
 DESCRIPTION:Tjek vaskeanvisningen. De fleste kan vaskes ved 60 grader og tørres med tørrebolde.
+END:VEVENT
+BEGIN:VEVENT
+UID:tandboerste@rutinekalender
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+RRULE:FREQ=YEARLY
+SUMMARY:Skift tandbørste
+END:VEVENT
+BEGIN:VEVENT
+UID:maanedsanalyse@rutinekalender
+DTSTART;TZID=Europe/Copenhagen:20260802T100000
+DTEND;TZID=Europe/Copenhagen:20260802T101500
+RRULE:FREQ=MONTHLY;BYDAY=1SU
+SUMMARY:Økonomi: Månedsanalyse
+DESCRIPTION:Download kontoudtog → upload i Månedsanalyse-chatten med budgetark → gennemfør analyse → erstat projektfilen med den opdaterede version (fast del af rutinen!).
+END:VEVENT
+BEGIN:VEVENT
+UID:budget-tjek@rutinekalender
+DTSTART;TZID=Europe/Copenhagen:20261003T100000
+DTEND;TZID=Europe/Copenhagen:20261003T101500
+RRULE:FREQ=MONTHLY;INTERVAL=3;BYDAY=1SA
+SUMMARY:Økonomi: Budget-tjek
+DESCRIPTION:Budget & Mål-chatten: Holder budgettet stadig? Er målene rigtige? Kør evt. scenarier.
+END:VEVENT
+BEGIN:VEVENT
+UID:investering-formue@rutinekalender
+DTSTART;TZID=Europe/Copenhagen:20260809T100000
+DTEND;TZID=Europe/Copenhagen:20260809T102000
+RRULE:FREQ=MONTHLY;INTERVAL=3;BYDAY=2SU
+SUMMARY:Økonomi: Investering & Formue
+DESCRIPTION:Porteføljegennemgang i Investering-chatten (ca. 2 uger efter Protectors kvartalsregnskab\, så tallene er friske). Ikke oftere - månedlig kurskiggeri er bevidst fravalgt.
+END:VEVENT
+BEGIN:VEVENT
+UID:forskudsopgoerelse@rutinekalender
+DTSTART;TZID=Europe/Copenhagen:20261115T100000
+DTEND;TZID=Europe/Copenhagen:20261115T102000
+RRULE:FREQ=YEARLY
+SUMMARY:Økonomi: Forskudsopgørelse
+DESCRIPTION:skat.dk: Tjek næste års trækprocent og fradrag (Master-chatten).
+END:VEVENT
+BEGIN:VEVENT
+UID:aarsopgoerelse@rutinekalender
+DTSTART;TZID=Europe/Copenhagen:20270314T100000
+DTEND;TZID=Europe/Copenhagen:20270314T102000
+RRULE:FREQ=YEARLY
+SUMMARY:Økonomi: Årsopgørelse
+DESCRIPTION:skat.dk: Kontrollér årsopgørelsen og ret aktiegevinster/-tab (Master-chatten).
+END:VEVENT
+BEGIN:VEVENT
+UID:aarsgennemgang@rutinekalender
+DTSTART;TZID=Europe/Copenhagen:20261213T100000
+DTEND;TZID=Europe/Copenhagen:20261213T103000
+RRULE:FREQ=YEARLY
+SUMMARY:Økonomi: Årsgennemgang
+DESCRIPTION:Master-chatten: Gik året som planlagt? Næste års mål. Forberedelse til lønforhandling (lønregulering sker i juni).
 END:VEVENT
 END:VCALENDAR
